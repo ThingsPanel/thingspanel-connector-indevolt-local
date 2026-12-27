@@ -1,0 +1,4 @@
+ThingsPanel P021 free base connector
+Copyright 2026 ThingsPanel contributors.
+
+ThingsPanel-owned first-party implementation of the TP-819-v2 P021 free base, limited to the currently implemented Indevolt owner-authorized fixed read-only meter profiles, is licensed under Apache-2.0 by the project rights holder. This grant excludes third-party material, separately licensed SDK/dependencies, vendor documents, paid/frozen features, and unimplemented or unsupported functionality. All applicable third-party licenses and notices remain in licenses/. This is a source license only, not device access permission, hardware certification, market publication, or a grant of vendor rights.
