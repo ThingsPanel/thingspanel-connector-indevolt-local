@@ -1,0 +1,21 @@
+=== RUN   TestProtocolMapping
+--- PASS: TestProtocolMapping (0.00s)
+=== RUN   TestActualGetData
+=== RUN   TestActualGetData/battery
+=== RUN   TestActualGetData/grid
+--- PASS: TestActualGetData (0.00s)
+    --- PASS: TestActualGetData/battery (0.00s)
+    --- PASS: TestActualGetData/grid (0.00s)
+=== RUN   TestNoRedirect
+--- PASS: TestNoRedirect (0.00s)
+=== RUN   TestSDKDiscovery
+--- PASS: TestSDKDiscovery (0.00s)
+=== RUN   TestMockLifecycle
+--- PASS: TestMockLifecycle (3.01s)
+=== RUN   TestActualMQTTWireFixture
+--- PASS: TestActualMQTTWireFixture (0.00s)
+=== RUN   TestLocalMQTTWire
+    mqtt_test.go:21: mosquitto not available
+--- SKIP: TestLocalMQTTWire (0.00s)
+PASS
+ok  	github.com/ThingsPanel/thingspanel-connector-indevolt-local	3.028s

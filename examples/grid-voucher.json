@@ -1,0 +1,1 @@
+{"host":"192.0.2.10","port":8080,"profile":"grid","auth_mode":"digest","user":"replace-device-user","password":"replace-device-password","timeout_seconds":10,"interval_seconds":10}
