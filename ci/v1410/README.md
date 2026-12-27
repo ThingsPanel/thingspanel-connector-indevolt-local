@@ -1,0 +1,1 @@
+Disposable Linux only; official ThingsPanel v1.4.10 pinned source and official Agent, local signed operator catalog, synthetic two profile GetData responses including Digest and no-auth modes, exact current/history seconds/online/recovery/real tenant binding/unbind. No actual equipment or formal image/market publication.
