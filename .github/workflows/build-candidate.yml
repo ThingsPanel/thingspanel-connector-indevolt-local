@@ -5,7 +5,7 @@ permissions:
   contents: read
   packages: write
 concurrency:
-  group: indevolt-local-candidate-659972c
+  group: indevolt-local-candidate-5203931
   cancel-in-progress: false
 jobs:
   candidate:
@@ -14,9 +14,9 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          # Exact source proven by P021 v1.4.10 CI 52188728046. Workflows only
-          # differ on the latest main; build the accepted source itself.
-          ref: 659972c9640cb0c5a3fa07b72920362b8354e5d3
+          # Exact license-only source; actual platform retest run 52190239077.
+          # Candidate only until both platform and registry checks pass.
+          ref: 520393158e5610470197e1fcaf9431ff20f74850
           persist-credentials: false
       - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
         with:
@@ -36,7 +36,7 @@ jobs:
           context: .
           platforms: linux/amd64,linux/arm64
           push: true
-          tags: ghcr.io/thingspanel/thingspanel-connector-indevolt-local:candidate-659972c
+          tags: ghcr.io/thingspanel/thingspanel-connector-indevolt-local:candidate-5203931
           provenance: false
           sbom: false
       - name: Verify actual registry manifest and capture digest
